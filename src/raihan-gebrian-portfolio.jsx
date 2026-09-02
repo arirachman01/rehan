@@ -96,7 +96,7 @@ const EXPERIENCE = [
     org: "Magang studi idependen bersitifikat",
     role: "Young banker at Bank Mandiri tbk",
     period: "September 2024 — Desember 2024",
-    image: "./e.png",
+    image: "./j.png",
     imageAlt: "Statistik live TikTok Raihan Store",
     points: [
       "Menyelesaikan Program Magang Bersertifikat Kampus Merdeka – Young Banker Program selama 4 bulan dengan total 900 jam/20 SKS dan memperoleh final score 87,9. Menguasai pemahaman dan penerapan produk perbankan Retail Funding dan Retail Lending, termasuk Funding Tabungan, Giro,Deposito, E-Channel, serta dasar analisis dan pengelolaan kredit. .",
